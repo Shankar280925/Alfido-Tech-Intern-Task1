@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stylish To-Do Planner</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>✨ Smart To-Do Planner</h1>
+
+    <!-- DEFAULT TASKS CARD -->
+    <div class="card">
+      <h2>🔁 Default Tasks (Daily)</h2>
+
+      <div class="input-row">
+        <input type="text" id="defaultTaskInput" placeholder="Add default task..." />
+        <button id="addDefaultBtn">Add</button>
+      </div>
+
+      <ul id="defaultTaskList" class="task-list"></ul>
+    </div>
+
+    <!-- DAY TASKS CARD -->
+    <div class="card">
+      <h2>📅 Tasks for Selected Day</h2>
+
+      <div class="input-column">
+        <input type="date" id="datePicker" />
+        <input type="text" id="taskInput" placeholder="Add task for this day..." />
+        <button id="addTaskBtn">Add Task</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
